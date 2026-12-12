@@ -38,7 +38,7 @@
 #I need the expression as part of the large expression for obvious
 #reasons. For now I'm allowing any filenames with :, but this could
 #interoperability problems with NTFS for e.g. which uses this char
-#to indicate a seperate stream in the file.
+#to indicate a separate stream in the file.
 #
 #man ascii was useful when writing this.
 #
